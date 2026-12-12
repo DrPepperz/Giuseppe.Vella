@@ -45,10 +45,6 @@
   a.b{display:block;text-align:center;padding:14px;border-radius:10px;font-weight:700;text-decoration:none;
       font-size:17px;border:3px solid #305f3f;background:#fafaf2;color:#305f3f}
   a.p{background:#f8b060;border-color:#c87028;color:#fff;text-shadow:1px 1px 0 #c87028}
-  #music{position:fixed;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;
-         border:3px solid #305f3f;background:#fafaf2;color:#305f3f;font-size:24px;font-weight:700;
-         box-shadow:0 2px 0 #1e4029;cursor:pointer}
-  #music.off{opacity:.55;text-decoration:line-through}
 </style>
 </head>
 <body>
@@ -66,26 +62,12 @@
     <a class="b" href="https://www.linkedin.com/in/giuseppe-vella-4a8517242">LinkedIn</a>
   </div>
 </main>
-<button id="music" class="off" aria-label="Musica on/off">♪</button>
-<audio id="bgm" src="tema.mp3" loop preload="auto"></audio>
 <script>
   const card=document.getElementById('card');
   function play(){card.classList.remove('play');void card.offsetWidth;card.classList.add('play');}
   window.addEventListener('load',play);
   card.querySelector('.tw').addEventListener('click',play);
 
-  const bgm=document.getElementById('bgm'), btn=document.getElementById('music');
-  bgm.volume=0.35; let muted=false;
-  function setUI(){btn.classList.toggle('off',bgm.paused);}
-  function start(){ if(muted) return; bgm.play().then(setUI).catch(setUI); }
-  start();
-  const first=(e)=>{if(e.target===btn)return;start();document.removeEventListener('pointerdown',first,true);};
-  document.addEventListener('pointerdown',first,true);
-  btn.addEventListener('click',e=>{
-    e.stopPropagation();
-    if(bgm.paused){muted=false;bgm.play().then(setUI).catch(setUI);}
-    else{muted=true;bgm.pause();setUI();}
-  });
 </script>
 </body>
 </html>
