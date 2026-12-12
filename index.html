@@ -23,6 +23,21 @@
   .flip{perspective:1400px;container-type:inline-size;cursor:pointer}
   .inner{display:grid;transition:transform .7s cubic-bezier(.4,.1,.2,1);transform-style:preserve-3d}
   .flip.flipped .inner{transform:rotateY(180deg)}
+  .front .tw,.front .orb,.front .flash,.front .cue{transition:visibility 0s linear .3s;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+  .flip.flipped .front .tw,.flip.flipped .front .orb,.flip.flipped .front .flash,.flip.flipped .front .cue{visibility:hidden;transition-delay:0s}
+  .back{visibility:hidden;transition:visibility 0s linear .3s}
+  .flip.flipped .back{visibility:visible}
+  @font-face{font-family:Pix;src:url(pixelify.woff) format('woff')}
+  .cue{position:absolute;right:0;bottom:0;width:15%;aspect-ratio:1;pointer-events:none;animation:curl 2.4s ease-in-out infinite;transform-origin:100% 100%}
+  .cue::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 50%,#c9a227 50%,#c9a227 54%,#14284b 54%);border-bottom-right-radius:10px;}
+  .cue{filter:drop-shadow(-2px -2px 3px rgba(0,0,0,.3))}
+  .cue span{position:absolute;right:6%;bottom:4%;font:2.9cqw/1 Pix,monospace;color:#f3d36b}
+  @keyframes curl{0%,70%,100%{transform:scale(1)}80%{transform:scale(1.35)}90%{transform:scale(1.1)}}
+  .tab{position:absolute;top:50%;right:-1px;transform:translateY(-50%);writing-mode:vertical-rl;background:#f8b060;color:#fff;
+       font:2.6cqw/1 Pix,monospace;letter-spacing:.12em;padding:2.2cqw 1.1cqw;border:2px solid #c87028;border-right:0;
+       border-radius:8px 0 0 8px;text-shadow:1px 1px 0 #c87028;pointer-events:none;animation:nudge 2.4s ease-in-out infinite}
+  @keyframes nudge{0%,70%,100%{translate:0 0}80%{translate:-6px 0}90%{translate:-2px 0}}
+  .flip.flipped .front .tab{visibility:hidden}
   .face{backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;overflow:hidden}
   .front{position:relative;grid-area:1/1;align-self:start}
   .back{grid-area:1/1;transform:rotateY(180deg)}
@@ -55,19 +70,21 @@
   @keyframes blink{0%{opacity:0}94%{opacity:1}100%{opacity:0}}
 
   .back{background:#14284b;color:#eef1f6;border:.6cqw solid #c9a227;box-sizing:border-box;
-        padding:3.2cqw 4cqw;display:flex;flex-direction:column;gap:1.8cqw;font-size:2.6cqw;line-height:1.35}
+        padding:2.6cqw 3.6cqw;display:flex;flex-direction:column;gap:1.2cqw;font-size:2.4cqw;line-height:1.35}
   .hd{display:flex;align-items:center;gap:3cqw;border-bottom:.35cqw solid #c9a227;padding-bottom:1.8cqw}
-  .hd img{width:12cqw;height:12cqw;border-radius:50%;image-rendering:pixelated;border:.4cqw solid #c9a227;flex:none}
-  .hd h1{margin:0;font-size:5cqw;letter-spacing:.02em;font-weight:700}
+  .hd img{width:10cqw;height:10cqw;border-radius:50%;image-rendering:pixelated;border:.4cqw solid #c9a227;flex:none}
+  .hd h1{margin:0;font-size:4.4cqw;letter-spacing:.02em;font-weight:700}
   .hd p{margin:.4cqw 0 0;color:#c9a227;font-size:2.8cqw;font-weight:600}
   .back h2{margin:0 0 1cqw;font-size:2.6cqw;text-transform:uppercase;letter-spacing:.14em;color:#c9a227}
   .tags{display:flex;flex-wrap:wrap;gap:1cqw}
   .tags span{border:.3cqw solid rgba(201,162,39,.7);border-radius:99px;padding:.4cqw 1.5cqw;font-size:2.35cqw}
-  .pubs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.1cqw}
+  .pubs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.8cqw}
   .pubs li{padding-left:2.4cqw;border-left:.45cqw solid #c9a227}
   .pubs a{color:#eef1f6;text-decoration:none;font-weight:600}
-  .pubs small{display:block;color:#aab6cc;font-size:2.35cqw}
-  .hint{margin-top:auto;text-align:right;color:#aab6cc;font-size:2.3cqw}
+  .pubs small{color:#aab6cc;font-size:2.3cqw;font-weight:400;margin-left:1cqw;white-space:nowrap}
+  .soc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5cqw;font-size:2.4cqw}
+  .soc b{color:#c9a227;font-weight:700}
+  .hint{margin-top:auto;display:none;text-align:right;color:#aab6cc;font-size:2.3cqw}
 
   .tap{color:#d8ecd2;text-align:center;font-size:14px;margin:10px 0 0;opacity:.85}
   body.pro .tap{color:#c9a227}
@@ -95,6 +112,8 @@
         <div class="orb"><img src="sfera.png" alt=""></div>
         <div class="flash"></div>
         <div class="tw"><img class="trainer" src="trainer.png" alt="Giuseppe in versione pixel"><img class="blink" src="trainer_blink.png" alt=""></div>
+        <div class="tab">TOCCA PER GIRARE ↻</div>
+        <div class="cue"><span>↻</span></div>
         <a class="li" href="https://www.linkedin.com/in/giuseppe-vella-4a8517242" aria-label="Apri il profilo LinkedIn"></a>
       </div>
       <div class="face back" aria-label="Profilo professionale">
@@ -106,19 +125,27 @@
         <div>
           <h2>Interessi di ricerca</h2>
           <div class="tags">
-            <span>Vaccinazioni e coperture vaccinali</span>
-            <span>Epidemiologia infettiva</span>
-            <span>Digital health e IA in prevenzione</span>
-            <span>Performance della prevenzione</span>
+            <span>Epidemiologia</span>
+            <span>Flussi sanitari</span>
+            <span>Digital Health ed AI</span>
+            <span>Valutazione della performance</span>
           </div>
         </div>
         <div>
           <h2>Pubblicazioni recenti</h2>
           <ul class="pubs">
-            <li><a href="https://doi.org/10.3389/fpubh.2026.1860473">Generative AI and the public health workforce: the Italian Chatbot Usability Questionnaire</a><small>Frontiers in Public Health · 2026</small></li>
+            <li><a href="https://doi.org/10.3389/fpubh.2026.1860473">Italian Chatbot Usability Questionnaire for the public health workforce</a><small>Frontiers in Public Health · 2026</small></li>
             <li><a href="https://doi.org/10.3389/fpubh.2026.1778953">Mapping digital public health training in Europe</a><small>Frontiers in Public Health · 2026</small></li>
-            <li><a href="https://doi.org/10.3390/vaccines14040366">Catch-up vaccination and infant vaccine hesitancy in Palermo</a><small>Vaccines · 2026</small></li>
-            <li><a href="https://doi.org/10.1016/j.ijid.2026.108379">Drivers of influenza vaccine acceptance in post-pandemic Italy</a><small>International Journal of Infectious Diseases · 2026</small></li>
+            <li><a href="https://doi.org/10.3390/vaccines14040366">Catch-up vaccination and vaccine hesitancy in Palermo</a><small>Vaccines · 2026</small></li>
+            <li><a href="https://doi.org/10.1016/j.ijid.2026.108379">Drivers of influenza vaccine acceptance in Italy</a><small>IJID · 2026</small></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Società scientifiche</h2>
+          <ul class="soc">
+            <li><b>SItI</b> · Board Ristretto GdL Digital Health e Intelligenza Artificiale</li>
+            <li><b>SIIAM</b> · Team Formazione</li>
+            <li><b>Membro</b> · ESPID, ERS, SIP, EUPHA, AIE</li>
           </ul>
         </div>
         <div class="hint">↻ tocca per tornare alla scheda trainer</div>
