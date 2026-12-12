@@ -1,23 +1,43 @@
 BEGIN:VCARD
 VERSION:3.0
-PRODID:-//Giuseppe Vella//vCard 2.0//IT
+PRODID:-//Giuseppe Vella//vCard 3.0//IT
 N;CHARSET=UTF-8:Vella;Giuseppe;;Dott.;
 FN;CHARSET=UTF-8:Dott. Giuseppe Vella
-NICKNAME:Giuseppe
 TITLE;CHARSET=UTF-8:Dirigente Medico di Igiene ed Epidemiologia
 ROLE;CHARSET=UTF-8:Medico specialista in Igiene e Medicina Preventiva
 ORG;CHARSET=UTF-8:Azienda Sanitaria Provinciale di Palermo;Dipartimento di 
  Prevenzione
-EMAIL;TYPE=INTERNET,HOME,PREF:giusvel@gmail.com
+EMAIL;TYPE=INTERNET,PREF:giusvel@gmail.com
 ADR;TYPE=WORK;CHARSET=UTF-8:;;;Palermo;PA;;Italia
 URL;TYPE=WORK:https://www.linkedin.com/in/giuseppe-vella-4a8517242
 X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/giuseppe-vella-4a
  8517242
-CATEGORIES;CHARSET=UTF-8:Sanità Pubblica,Epidemiologia,Prevenzione,Digital
-  Health
+URL:https://drpepperz.github.io/giuseppe.vella/
 NOTE;CHARSET=UTF-8:Sanità pubblica\, epidemiologia e prevenzione. Digital 
  health e intelligenza artificiale applicate alla prevenzione.
-TZ:+01:00
+PHOTO;ENCODING=b;TYPE=PNG:iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAIAAABoJHXvAAAEf
+ ElEQVR42u2dz0sUYRyHX8U6eBBRiRCJkCWsbLGIKJCQDhYoRYdARMJunTyIh2X/gMVDePDUoUN
+ EiBAkhEF6CA9BFmSxiUhsIrKIRIF46BBSHaZ9jRlmnB/vzLzv7vOchl1ndp2vn8fv/HrfurauA
+ QHmUM8uoGAQIw0GfdeX+VJMWx4oZEgYUDAQok63LjE+71WHLUkYSoQqVmIgAd6evhLT15gbe2u
+ KJEkYSoSqUaIfAcbnvfhsmaQkSRhKBNOV6GFC3QQYUZIJuJGEoUQwS4nKBdiwvZzY7thvv6y5J
+ EkYSgQjlKjKhE4BzuSzie2O4UIxiiQTcCMJQ4mgsxKVm9CPANsznf63vF3aUCJJTdxIwlAiaKj
+ E+EzoR3cRLZdkA6ncjSQMJYIw4VZtVT1hKrqTrBS33N6aGGy2vfJgfvlQN8rdEug+HxKGEsEIJ
+ TqbQxMvGXtwIXsihC0D/cuQbpQ7M1C7SMJQIqSuRFUmDHTCsFqJ6EYShhKBggEFo2CQepdo9GH
+ ypb7hEGuVV9dsr2x//6RVu0jCUCLUwkg4gQz2fmkmivcC0d7WYy2siC0SBhSsBpWobXP4cHrSI
+ dJIq98fywnTzi6SMJQItTleonKDOVd3fsTgtZskDCgYStSQBFo450c4zyWSMKBgtanEVI6X/Zw
+ MPHL2lrVw+t47a6E4sRPlQ8NtUDaQ869fpHgETcJQItT4RANSXNpukIQBBUOJibG7vuh4LZviB
+ g+ecJnfJWFAwVBiwmw9ymq+QRIGFAwl6om8PtLRfYaEAQUDnZUoR4wZLlTGia2MuFVanNR8T/W
+ NP1EyBDcJQ4mAEt1kIgeCePPqqbXQe2MkypaVN4eb5RUdTEjCUCJw4OyG9GdEIuqXhAEFQ4k6Y
+ KLKSBgFA5QYdwf4az3MH9zRrt8kDCgYCH9zr6TyGIs8qfh4vFurHTQ6tSqSOoXonIyAYR9QIlA
+ woGAUDGr8wFn2YKNT9nmc5f05qq6qCPeTk5n+nFbXl0kYSgR9Ji3VZOBE52T3kqWpu0LFHYbpC
+ tDP8TIJQ4lQfV2ih9w82KtvsRa+bSzZ3io/fxBig6VN+4zMxzr7rIWmUN8wSZGSMJQIqU9tH7F
+ dlCbcbw5zH/XPvR03JUo+zp47dDvnhz67vSWV2Nh0PIzqd9dCuDFQc0jCUCKY3iVGNKFEakqKy
+ 8ONHqyXytZCV6ZDiQkPusTKL+jRBqvqJEkYSoTUlSi7F9kuyg7H2S6qMqH+yPb1v7//Frcflof
+ kzyb/hGgOSRhKBA27RA833snVxW3CcO3ih+IPa6H3olDbHEYkkAlJGEoEIw6cEzAhkDAKBporU
+ XY4jeJr8l9aNoey31soHL7W1f4R2+one4ZMaQ5JGEoECgYUjIIBI+H4Z6Hw7zzh9Xyr7RVJfva
+ U21skDCgYVIES5QHvXC7S6iQMKBhU5dwrHh1gYehLZbGVhAEFAxH56ZX4cD4XI3zM/C7if8pYx
+ HZ9hIShRECJMUlSaH+BmIShRECJxtlSN++RMJQIKBFIGAWDtPkLSQKI9TalLVYAAAAASUVORK5
+ CYII=
 UID:urn:uuid:43cb7a90-1d3e-5621-9c16-1e4c9828bd54
-REV:20261212T112940Z
+REV:20261212T132824Z
 END:VCARD

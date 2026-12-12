@@ -4,29 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Giuseppe Vella · Scheda Trainer</title>
+<title>Dr. Giuseppe Vella</title>
+<meta name="description" content="Dirigente Medico di Igiene ed Epidemiologia, ASP Palermo">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dr. Giuseppe Vella">
+<meta property="og:description" content="Dirigente Medico di Igiene ed Epidemiologia, ASP Palermo">
+<meta property="og:url" content="https://drpepperz.github.io/giuseppe.vella/">
+<meta property="og:image" content="https://drpepperz.github.io/giuseppe.vella/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://drpepperz.github.io/giuseppe.vella/og.png">
+<link rel="apple-touch-icon" href="ritratto.png">
 <style>
-  body{margin:0;background:#2f6840;font-family:system-ui,-apple-system,sans-serif;display:flex;justify-content:center}
+  body{margin:0;background:#2f6840;font-family:system-ui,-apple-system,sans-serif;display:flex;justify-content:center;transition:background .6s}
+  body.pro{background:#0f1f3d}
   main{max-width:640px;width:100%;padding:16px;box-sizing:border-box}
-  .card{position:relative;overflow:hidden;border-radius:10px}
-  .card img{display:block;image-rendering:pixelated}
+  .flip{perspective:1400px;container-type:inline-size;cursor:pointer}
+  .inner{display:grid;transition:transform .7s cubic-bezier(.4,.1,.2,1);transform-style:preserve-3d}
+  .flip.flipped .inner{transform:rotateY(180deg)}
+  .face{backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;overflow:hidden}
+  .front{position:relative;grid-area:1/1;align-self:start}
+  .back{grid-area:1/1;transform:rotateY(180deg)}
+
+  .front img{display:block;image-rendering:pixelated}
   .base{width:100%;height:auto}
   a.li{position:absolute;left:3%;top:37.7%;width:61%;height:4.8%;border-radius:6px}
   a.li:active{background:rgba(40,90,170,.15)}
-
-  .tw{position:absolute;left:69.5%;top:9.58%;width:22%;height:38.32%;cursor:pointer}
-  .trainer{width:100%;height:100%;transform-origin:50% 100%;opacity:0}
+  .tw{position:absolute;left:69.5%;top:9.58%;width:22%;height:38.32%}
+  .tw img{position:absolute;inset:0;width:100%;height:100%}
+  .trainer{transform-origin:50% 100%;opacity:0}
+  .blink{opacity:0}
   .orb{position:absolute;left:78%;top:38.3%;width:5.5%;height:6.59%}
   .orb img{width:100%;height:100%}
   .flash{position:absolute;left:80.75%;top:41.6%;width:30%;aspect-ratio:1;border-radius:50%;
          background:radial-gradient(circle,#fff 0%,#fff 35%,rgba(255,255,255,.6) 55%,rgba(255,255,255,0) 72%);
          transform:translate(-50%,-50%) scale(0);opacity:0;pointer-events:none}
-
   .play .orb{animation:drop .4s cubic-bezier(.4,0,.6,1) both, shake .2s steps(4) .42s both, burst .15s ease-out .64s both}
   .play .flash{animation:flash .4s ease-out .64s both}
   .play .trainer{animation:appear .3s ease-out .7s both, color .2s linear 1s both}
   .play .tw{animation:idle .9s steps(1) 1.3s infinite}
-
+  .play .blink{animation:blink 3.6s steps(1) 2.2s infinite}
   @keyframes drop{0%{transform:translateY(-700%)}70%{transform:translateY(0)}85%{transform:translateY(-35%)}100%{transform:translateY(0)}}
   @keyframes shake{0%,100%{translate:0 0}25%{translate:-12% 0}75%{translate:12% 0}}
   @keyframes burst{to{scale:1.8;opacity:0}}
@@ -34,40 +52,97 @@
   @keyframes appear{0%{opacity:1;transform:scale(0);filter:brightness(60)}70%{transform:scale(1.08);filter:brightness(60)}100%{opacity:1;transform:scale(1);filter:brightness(60)}}
   @keyframes color{from{opacity:1;filter:brightness(60)}to{opacity:1;filter:brightness(1)}}
   @keyframes idle{0%{transform:translateY(0)}50%{transform:translateY(-1.6%)}}
+  @keyframes blink{0%{opacity:0}94%{opacity:1}100%{opacity:0}}
 
-  @media (prefers-reduced-motion: reduce){
-    .trainer{opacity:1 !important;animation:none !important}
-    .tw{animation:none !important}
-    .orb,.flash{display:none}
-  }
+  .back{background:#14284b;color:#eef1f6;border:.6cqw solid #c9a227;box-sizing:border-box;
+        padding:3.2cqw 4cqw;display:flex;flex-direction:column;gap:1.8cqw;font-size:2.6cqw;line-height:1.35}
+  .hd{display:flex;align-items:center;gap:3cqw;border-bottom:.35cqw solid #c9a227;padding-bottom:1.8cqw}
+  .hd img{width:12cqw;height:12cqw;border-radius:50%;image-rendering:pixelated;border:.4cqw solid #c9a227;flex:none}
+  .hd h1{margin:0;font-size:5cqw;letter-spacing:.02em;font-weight:700}
+  .hd p{margin:.4cqw 0 0;color:#c9a227;font-size:2.8cqw;font-weight:600}
+  .back h2{margin:0 0 1cqw;font-size:2.6cqw;text-transform:uppercase;letter-spacing:.14em;color:#c9a227}
+  .tags{display:flex;flex-wrap:wrap;gap:1cqw}
+  .tags span{border:.3cqw solid rgba(201,162,39,.7);border-radius:99px;padding:.4cqw 1.5cqw;font-size:2.35cqw}
+  .pubs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.1cqw}
+  .pubs li{padding-left:2.4cqw;border-left:.45cqw solid #c9a227}
+  .pubs a{color:#eef1f6;text-decoration:none;font-weight:600}
+  .pubs small{display:block;color:#aab6cc;font-size:2.35cqw}
+  .hint{margin-top:auto;text-align:right;color:#aab6cc;font-size:2.3cqw}
 
-  .btns{display:grid;gap:10px;margin-top:14px}
+  .tap{color:#d8ecd2;text-align:center;font-size:14px;margin:10px 0 0;opacity:.85}
+  body.pro .tap{color:#c9a227}
+  .btns{display:grid;gap:10px;margin-top:12px}
   a.b{display:block;text-align:center;padding:14px;border-radius:10px;font-weight:700;text-decoration:none;
       font-size:17px;border:3px solid #305f3f;background:#fafaf2;color:#305f3f}
   a.p{background:#f8b060;border-color:#c87028;color:#fff;text-shadow:1px 1px 0 #c87028}
+  body.pro a.b{border-color:#c9a227;background:#14284b;color:#eef1f6}
+  body.pro a.p{background:#c9a227;color:#14284b;text-shadow:none}
+
+  @media (prefers-reduced-motion: reduce){
+    .trainer{opacity:1 !important;animation:none !important}
+    .tw,.blink{animation:none !important}
+    .orb,.flash{display:none}
+    .inner{transition:none}
+  }
 </style>
 </head>
 <body>
 <main>
-  <div class="card" id="card">
-    <img class="base" src="scheda.png" alt="Scheda trainer di Giuseppe Vella, Dirigente Medico di Igiene ed Epidemiologia, ASP Palermo">
-    <div class="orb"><img src="sfera.png" alt=""></div>
-    <div class="flash"></div>
-    <div class="tw"><img class="trainer" src="trainer.png" alt="Giuseppe in versione pixel" title="Tocca per rivedere"></div>
-    <a class="li" href="https://www.linkedin.com/in/giuseppe-vella-4a8517242" aria-label="Apri il profilo LinkedIn"></a>
+  <div class="flip" id="flip">
+    <div class="inner">
+      <div class="face front" id="card">
+        <img class="base" src="scheda.png" alt="Scheda trainer di Giuseppe Vella, Dirigente Medico di Igiene ed Epidemiologia, ASP Palermo">
+        <div class="orb"><img src="sfera.png" alt=""></div>
+        <div class="flash"></div>
+        <div class="tw"><img class="trainer" src="trainer.png" alt="Giuseppe in versione pixel"><img class="blink" src="trainer_blink.png" alt=""></div>
+        <a class="li" href="https://www.linkedin.com/in/giuseppe-vella-4a8517242" aria-label="Apri il profilo LinkedIn"></a>
+      </div>
+      <div class="face back" aria-label="Profilo professionale">
+        <div class="hd">
+          <img src="ritratto.png" alt="">
+          <div><h1>Dr. Giuseppe Vella</h1>
+          <p>Igiene ed Epidemiologia · ASP Palermo</p></div>
+        </div>
+        <div>
+          <h2>Interessi di ricerca</h2>
+          <div class="tags">
+            <span>Vaccinazioni e coperture vaccinali</span>
+            <span>Epidemiologia infettiva</span>
+            <span>Digital health e IA in prevenzione</span>
+            <span>Performance della prevenzione</span>
+          </div>
+        </div>
+        <div>
+          <h2>Pubblicazioni recenti</h2>
+          <ul class="pubs">
+            <li><a href="https://doi.org/10.3389/fpubh.2026.1860473">Generative AI and the public health workforce: the Italian Chatbot Usability Questionnaire</a><small>Frontiers in Public Health · 2026</small></li>
+            <li><a href="https://doi.org/10.3389/fpubh.2026.1778953">Mapping digital public health training in Europe</a><small>Frontiers in Public Health · 2026</small></li>
+            <li><a href="https://doi.org/10.3390/vaccines14040366">Catch-up vaccination and infant vaccine hesitancy in Palermo</a><small>Vaccines · 2026</small></li>
+            <li><a href="https://doi.org/10.1016/j.ijid.2026.108379">Drivers of influenza vaccine acceptance in post-pandemic Italy</a><small>International Journal of Infectious Diseases · 2026</small></li>
+          </ul>
+        </div>
+        <div class="hint">↻ tocca per tornare alla scheda trainer</div>
+      </div>
+    </div>
   </div>
+  <p class="tap" id="tap">↻ Tocca la scheda per girarla</p>
   <div class="btns">
-    <a class="b p" href="giuseppe-vella.vcf" download>Salva contatto</a>
+    <a class="b p" href="giuseppe-vella.vcf">Salva contatto</a>
     <a class="b" href="mailto:giusvel@gmail.com">Email</a>
     <a class="b" href="https://www.linkedin.com/in/giuseppe-vella-4a8517242">LinkedIn</a>
   </div>
 </main>
 <script>
-  const card=document.getElementById('card');
+  const card=document.getElementById('card'), flip=document.getElementById('flip');
   function play(){card.classList.remove('play');void card.offsetWidth;card.classList.add('play');}
   window.addEventListener('load',play);
-  card.querySelector('.tw').addEventListener('click',play);
-
+  flip.addEventListener('click',e=>{
+    if(e.target.closest('a')) return;
+    const back=!flip.classList.contains('flipped');
+    flip.classList.toggle('flipped',back);
+    document.body.classList.toggle('pro',back);
+    if(!back) setTimeout(play,350);
+  });
 </script>
 </body>
 </html>
