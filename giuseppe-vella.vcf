@@ -1,0 +1,25 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Giuseppe Vella//vCard 2.0//IT
+N;CHARSET=UTF-8:Vella;Giuseppe;;Dott.;
+FN;CHARSET=UTF-8:Dott. Giuseppe Vella
+NICKNAME:Giuseppe
+TITLE;CHARSET=UTF-8:Dirigente Medico di Igiene ed Epidemiologia
+ROLE;CHARSET=UTF-8:Medico specialista in Igiene e Medicina Preventiva
+ORG;CHARSET=UTF-8:Azienda Sanitaria Provinciale di Palermo;Dipartimento di 
+ Prevenzione
+EMAIL;TYPE=INTERNET,WORK:giuseppe.vella@asppalermo.org
+EMAIL;TYPE=INTERNET,HOME,PREF:giusvel@gmail.com
+TEL;TYPE=CELL,VOICE,PREF:+39 329 792 8424
+ADR;TYPE=WORK;CHARSET=UTF-8:;;;Palermo;PA;;Italia
+URL;TYPE=WORK:https://www.linkedin.com/in/giuseppe-vella-4a8517242
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/giuseppe-vella-4a
+ 8517242
+CATEGORIES;CHARSET=UTF-8:Sanità Pubblica,Epidemiologia,Prevenzione,Digital
+  Health
+NOTE;CHARSET=UTF-8:Sanità pubblica\, epidemiologia e prevenzione. Digital 
+ health e intelligenza artificiale applicate alla prevenzione.
+TZ:+01:00
+UID:urn:uuid:43cb7a90-1d3e-5621-9c16-1e4c9828bd54
+REV:20261212T112940Z
+END:VCARD
